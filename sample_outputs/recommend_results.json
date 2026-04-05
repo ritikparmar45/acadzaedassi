@@ -1,0 +1,634 @@
+[
+  {
+    "student_id": "STU001",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "revision",
+        "target_subject": "Chemistry",
+        "target_chapter": "Organic",
+        "parameters": {
+          "label": "Flash Revision",
+          "description": "Quick review of key concepts and formula sheets.",
+          "idealDuration": 30,
+          "minQuestions": 10,
+          "difficultyRange": [
+            1,
+            3
+          ]
+        },
+        "question_ids": [
+          "65b2f115abc123456789",
+          "Q052",
+          "65b2f090abc123456789",
+          "Q147",
+          "Q102",
+          "Q022",
+          "Q154",
+          "Q024"
+        ],
+        "reasoning": "Keep concepts fresh.",
+        "message": "Quick brush-up."
+      }
+    ]
+  },
+  {
+    "student_id": "STU002",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "practiceTest",
+        "target_subject": "Biology",
+        "target_chapter": "Botany",
+        "parameters": {
+          "label": "Practice Test",
+          "description": "Full length mock test to build exam stamina.",
+          "idealDuration": 180,
+          "minQuestions": 45,
+          "difficultyRange": [
+            2,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q093",
+          "Q072",
+          "Q031",
+          "Q178",
+          "Q108",
+          "Q153",
+          "Q128",
+          "Q032"
+        ],
+        "reasoning": "Excellent performance.",
+        "message": "Ready for a real challenge?"
+      }
+    ]
+  },
+  {
+    "student_id": "STU003",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "speedRace",
+        "target_subject": "Physics",
+        "target_chapter": "Optics",
+        "parameters": {
+          "label": "Speed Race",
+          "description": "Solve easy questions as fast as possible to build speed.",
+          "idealDuration": 20,
+          "minQuestions": 30,
+          "difficultyRange": [
+            1,
+            2
+          ]
+        },
+        "question_ids": [
+          "Q012",
+          "Q074",
+          "65b2f095abc123456789",
+          "Q062",
+          "Q059",
+          "Q183",
+          "Q189",
+          "Q141"
+        ],
+        "reasoning": "High average solving time.",
+        "message": "Pick up the pace."
+      }
+    ]
+  },
+  {
+    "student_id": "STU004",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "concept",
+        "target_subject": "Physics",
+        "target_chapter": "Mechanics",
+        "parameters": {
+          "label": "Concept Deep Dive",
+          "description": "Video lectures and basic solved examples for weak topics.",
+          "idealDuration": 45,
+          "minQuestions": 5,
+          "difficultyRange": [
+            1,
+            2
+          ]
+        },
+        "question_ids": [
+          "Q089",
+          "Q148",
+          "Q193",
+          "65b2f085abc123456789",
+          "Q179",
+          "Q121",
+          "Q183",
+          "Q123"
+        ],
+        "reasoning": "Low accuracy detect in last session.",
+        "message": "Strengthen basics first."
+      },
+      {
+        "step_number": 2,
+        "dost_type": "practiceAssignment",
+        "target_subject": "Physics",
+        "target_chapter": "Mechanics",
+        "parameters": {
+          "label": "Daily Practice Assignment",
+          "description": "Regular homework to reinforce daily learning.",
+          "idealDuration": 60,
+          "minQuestions": 15,
+          "difficultyRange": [
+            2,
+            4
+          ]
+        },
+        "question_ids": [
+          "Q123",
+          "Q121",
+          "Q074",
+          "Q183",
+          "65b2f085abc123456789",
+          "Q089",
+          "Q148",
+          "Q179"
+        ],
+        "reasoning": "Reinforce concepts.",
+        "message": "Practice makes perfect."
+      },
+      {
+        "step_number": 3,
+        "dost_type": "pickingPower",
+        "target_subject": "Physics",
+        "target_chapter": "Mechanics",
+        "parameters": {
+          "label": "Picking Power (Accuracy Focus)",
+          "description": "Focus on selecting the right questions to solve and skipping tricky ones.",
+          "idealDuration": 40,
+          "minQuestions": 15,
+          "difficultyRange": [
+            3,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q183",
+          "Q193",
+          "65b2f085abc123456789",
+          "Q121",
+          "Q123",
+          "Q074",
+          "Q148",
+          "Q179"
+        ],
+        "reasoning": "Avoid risky attempts.",
+        "message": "Accuracy over quantity."
+      }
+    ]
+  },
+  {
+    "student_id": "STU005",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "concept",
+        "target_subject": "Math",
+        "target_chapter": "Algebra",
+        "parameters": {
+          "label": "Concept Deep Dive",
+          "description": "Video lectures and basic solved examples for weak topics.",
+          "idealDuration": 45,
+          "minQuestions": 5,
+          "difficultyRange": [
+            1,
+            2
+          ]
+        },
+        "question_ids": [
+          "Q171",
+          "65b2f010abc123456789",
+          "65b2f065abc123456789",
+          "Q038",
+          "Q119",
+          "Q091",
+          "Q112",
+          "Q113"
+        ],
+        "reasoning": "Low accuracy detect in last session.",
+        "message": "Strengthen basics first."
+      },
+      {
+        "step_number": 2,
+        "dost_type": "practiceAssignment",
+        "target_subject": "Math",
+        "target_chapter": "Algebra",
+        "parameters": {
+          "label": "Daily Practice Assignment",
+          "description": "Regular homework to reinforce daily learning.",
+          "idealDuration": 60,
+          "minQuestions": 15,
+          "difficultyRange": [
+            2,
+            4
+          ]
+        },
+        "question_ids": [
+          "Q172",
+          "Q119",
+          "Q112",
+          "Q087",
+          "Q113",
+          "65b2f010abc123456789",
+          "Q171",
+          "Q038"
+        ],
+        "reasoning": "Reinforce concepts.",
+        "message": "Practice makes perfect."
+      },
+      {
+        "step_number": 3,
+        "dost_type": "pickingPower",
+        "target_subject": "Math",
+        "target_chapter": "Algebra",
+        "parameters": {
+          "label": "Picking Power (Accuracy Focus)",
+          "description": "Focus on selecting the right questions to solve and skipping tricky ones.",
+          "idealDuration": 40,
+          "minQuestions": 15,
+          "difficultyRange": [
+            3,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q038",
+          "Q044",
+          "65b2f065abc123456789",
+          "Q171",
+          "Q172",
+          "65b2f010abc123456789",
+          "Q192",
+          "Q098"
+        ],
+        "reasoning": "Avoid risky attempts.",
+        "message": "Accuracy over quantity."
+      }
+    ]
+  },
+  {
+    "student_id": "STU006",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "speedRace",
+        "target_subject": "Physics",
+        "target_chapter": "Modern Physics",
+        "parameters": {
+          "label": "Speed Race",
+          "description": "Solve easy questions as fast as possible to build speed.",
+          "idealDuration": 20,
+          "minQuestions": 30,
+          "difficultyRange": [
+            1,
+            2
+          ]
+        },
+        "question_ids": [
+          "Q059",
+          "Q058",
+          "Q186",
+          "Q036",
+          "Q002"
+        ],
+        "reasoning": "High average solving time.",
+        "message": "Pick up the pace."
+      },
+      {
+        "step_number": 2,
+        "dost_type": "pickingPower",
+        "target_subject": "Physics",
+        "target_chapter": "Modern Physics",
+        "parameters": {
+          "label": "Picking Power (Accuracy Focus)",
+          "description": "Focus on selecting the right questions to solve and skipping tricky ones.",
+          "idealDuration": 40,
+          "minQuestions": 15,
+          "difficultyRange": [
+            3,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q059",
+          "Q186",
+          "Q036",
+          "Q058",
+          "Q002"
+        ],
+        "reasoning": "Avoid risky attempts.",
+        "message": "Accuracy over quantity."
+      }
+    ]
+  },
+  {
+    "student_id": "STU007",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "practiceTest",
+        "target_subject": "Math",
+        "target_chapter": "Trigonometry",
+        "parameters": {
+          "label": "Practice Test",
+          "description": "Full length mock test to build exam stamina.",
+          "idealDuration": 180,
+          "minQuestions": 45,
+          "difficultyRange": [
+            2,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q163",
+          "Q057",
+          "Q069",
+          "Q026",
+          "Q004",
+          "Q008",
+          "Q003",
+          "Q111"
+        ],
+        "reasoning": "Excellent performance.",
+        "message": "Ready for a real challenge?"
+      }
+    ]
+  },
+  {
+    "student_id": "STU008",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "concept",
+        "target_subject": "Chemistry",
+        "target_chapter": "Physical",
+        "parameters": {
+          "label": "Concept Deep Dive",
+          "description": "Video lectures and basic solved examples for weak topics.",
+          "idealDuration": 45,
+          "minQuestions": 5,
+          "difficultyRange": [
+            1,
+            2
+          ]
+        },
+        "question_ids": [
+          "65b2f025abc123456789",
+          "Q133",
+          "Q114",
+          "Q064",
+          "Q197",
+          "Q077",
+          "65b2f155abc123456789",
+          "Q054"
+        ],
+        "reasoning": "Low accuracy detect in last session.",
+        "message": "Strengthen basics first."
+      },
+      {
+        "step_number": 2,
+        "dost_type": "practiceAssignment",
+        "target_subject": "Chemistry",
+        "target_chapter": "Physical",
+        "parameters": {
+          "label": "Daily Practice Assignment",
+          "description": "Regular homework to reinforce daily learning.",
+          "idealDuration": 60,
+          "minQuestions": 15,
+          "difficultyRange": [
+            2,
+            4
+          ]
+        },
+        "question_ids": [
+          "65b2f155abc123456789",
+          "Q064",
+          "Q054",
+          "Q197",
+          "65b2f025abc123456789",
+          "65b2f190abc123456789",
+          "Q198",
+          "Q114"
+        ],
+        "reasoning": "Reinforce concepts.",
+        "message": "Practice makes perfect."
+      },
+      {
+        "step_number": 3,
+        "dost_type": "pickingPower",
+        "target_subject": "Chemistry",
+        "target_chapter": "Physical",
+        "parameters": {
+          "label": "Picking Power (Accuracy Focus)",
+          "description": "Focus on selecting the right questions to solve and skipping tricky ones.",
+          "idealDuration": 40,
+          "minQuestions": 15,
+          "difficultyRange": [
+            3,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q114",
+          "65b2f190abc123456789",
+          "65b2f025abc123456789",
+          "65b2f155abc123456789",
+          "Q133",
+          "Q198",
+          "Q197",
+          "Q077"
+        ],
+        "reasoning": "Avoid risky attempts.",
+        "message": "Accuracy over quantity."
+      }
+    ]
+  },
+  {
+    "student_id": "STU009",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "concept",
+        "target_subject": "Physics",
+        "target_chapter": "Mechanics",
+        "parameters": {
+          "label": "Concept Deep Dive",
+          "description": "Video lectures and basic solved examples for weak topics.",
+          "idealDuration": 45,
+          "minQuestions": 5,
+          "difficultyRange": [
+            1,
+            2
+          ]
+        },
+        "question_ids": [
+          "65b2f085abc123456789",
+          "Q148",
+          "Q179",
+          "Q123",
+          "Q074",
+          "Q121",
+          "Q089",
+          "Q193"
+        ],
+        "reasoning": "Low accuracy detect in last session.",
+        "message": "Strengthen basics first."
+      },
+      {
+        "step_number": 2,
+        "dost_type": "practiceAssignment",
+        "target_subject": "Physics",
+        "target_chapter": "Mechanics",
+        "parameters": {
+          "label": "Daily Practice Assignment",
+          "description": "Regular homework to reinforce daily learning.",
+          "idealDuration": 60,
+          "minQuestions": 15,
+          "difficultyRange": [
+            2,
+            4
+          ]
+        },
+        "question_ids": [
+          "Q179",
+          "Q089",
+          "Q148",
+          "Q193",
+          "Q074",
+          "Q123",
+          "65b2f085abc123456789",
+          "Q183"
+        ],
+        "reasoning": "Reinforce concepts.",
+        "message": "Practice makes perfect."
+      },
+      {
+        "step_number": 3,
+        "dost_type": "pickingPower",
+        "target_subject": "Physics",
+        "target_chapter": "Mechanics",
+        "parameters": {
+          "label": "Picking Power (Accuracy Focus)",
+          "description": "Focus on selecting the right questions to solve and skipping tricky ones.",
+          "idealDuration": 40,
+          "minQuestions": 15,
+          "difficultyRange": [
+            3,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q089",
+          "Q179",
+          "Q193",
+          "Q074",
+          "65b2f085abc123456789",
+          "Q148",
+          "Q123",
+          "Q121"
+        ],
+        "reasoning": "Avoid risky attempts.",
+        "message": "Accuracy over quantity."
+      }
+    ]
+  },
+  {
+    "student_id": "STU010",
+    "recommendations": [
+      {
+        "step_number": 1,
+        "dost_type": "concept",
+        "target_subject": "Math",
+        "target_chapter": "Calculus",
+        "parameters": {
+          "label": "Concept Deep Dive",
+          "description": "Video lectures and basic solved examples for weak topics.",
+          "idealDuration": 45,
+          "minQuestions": 5,
+          "difficultyRange": [
+            1,
+            2
+          ]
+        },
+        "question_ids": [
+          "65b2f160abc123456789",
+          "Q131",
+          "Q122",
+          "Q053",
+          "Q082",
+          "Q083",
+          "Q182",
+          "65b2f165abc123456789"
+        ],
+        "reasoning": "Low accuracy detect in last session.",
+        "message": "Strengthen basics first."
+      },
+      {
+        "step_number": 2,
+        "dost_type": "practiceAssignment",
+        "target_subject": "Math",
+        "target_chapter": "Calculus",
+        "parameters": {
+          "label": "Daily Practice Assignment",
+          "description": "Regular homework to reinforce daily learning.",
+          "idealDuration": 60,
+          "minQuestions": 15,
+          "difficultyRange": [
+            2,
+            4
+          ]
+        },
+        "question_ids": [
+          "Q082",
+          "Q122",
+          "65b2f165abc123456789",
+          "65b2f080abc123456789",
+          "Q131",
+          "Q156",
+          "Q182",
+          "Q053"
+        ],
+        "reasoning": "Reinforce concepts.",
+        "message": "Practice makes perfect."
+      },
+      {
+        "step_number": 3,
+        "dost_type": "pickingPower",
+        "target_subject": "Math",
+        "target_chapter": "Calculus",
+        "parameters": {
+          "label": "Picking Power (Accuracy Focus)",
+          "description": "Focus on selecting the right questions to solve and skipping tricky ones.",
+          "idealDuration": 40,
+          "minQuestions": 15,
+          "difficultyRange": [
+            3,
+            5
+          ]
+        },
+        "question_ids": [
+          "Q182",
+          "Q083",
+          "65b2f165abc123456789",
+          "65b2f160abc123456789",
+          "65b2f015abc123456789",
+          "Q122",
+          "Q082",
+          "65b2f145abc123456789"
+        ],
+        "reasoning": "Avoid risky attempts.",
+        "message": "Accuracy over quantity."
+      }
+    ]
+  }
+]

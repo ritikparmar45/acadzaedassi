@@ -1,0 +1,181 @@
+[
+  {
+    "student_id": "STU001",
+    "overall_accuracy": 70.0,
+    "avg_time_per_question": 1.25,
+    "subject_breakdown": {
+      "Physics": "75.0%",
+      "Chemistry": "65.0%"
+    },
+    "chapter_breakdown": {
+      "Mechanics": "75.0%",
+      "Organic": "65.0%"
+    },
+    "strengths": [],
+    "weaknesses": [],
+    "insights": []
+  },
+  {
+    "student_id": "STU002",
+    "overall_accuracy": 62.5,
+    "avg_time_per_question": 1.2,
+    "subject_breakdown": {
+      "Physics": "40.0%",
+      "Biology": "86.0%"
+    },
+    "chapter_breakdown": {
+      "Heat": "40.0%",
+      "Botany": "86.0%"
+    },
+    "strengths": [
+      "Biology"
+    ],
+    "weaknesses": [
+      "Physics"
+    ],
+    "insights": []
+  },
+  {
+    "student_id": "STU003",
+    "overall_accuracy": 83.5,
+    "avg_time_per_question": 2.45,
+    "subject_breakdown": {
+      "Math": "96.67%",
+      "Physics": "72.0%"
+    },
+    "chapter_breakdown": {
+      "Calculus": "96.67%",
+      "Optics": "72.0%"
+    },
+    "strengths": [
+      "Math"
+    ],
+    "weaknesses": [],
+    "insights": []
+  },
+  {
+    "student_id": "STU004",
+    "overall_accuracy": 50.0,
+    "avg_time_per_question": 1.56,
+    "subject_breakdown": {
+      "Chemistry": "55.0%",
+      "Physics": "46.0%"
+    },
+    "chapter_breakdown": {
+      "Inorganic": "55.0%",
+      "Mechanics": "46.0%"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Physics"
+    ],
+    "insights": [
+      "High negative marking"
+    ]
+  },
+  {
+    "student_id": "STU005",
+    "overall_accuracy": 47.5,
+    "avg_time_per_question": 0.39,
+    "subject_breakdown": {
+      "Biology": "75.0%",
+      "Math": "20.0%"
+    },
+    "chapter_breakdown": {
+      "Zoology": "75.0%",
+      "Algebra": "20.0%"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Math"
+    ],
+    "insights": [
+      "Weak conceptual foundation",
+      "High negative marking"
+    ]
+  },
+  {
+    "student_id": "STU006",
+    "overall_accuracy": 67.0,
+    "avg_time_per_question": 3.33,
+    "subject_breakdown": {
+      "Physics": "66.67%"
+    },
+    "chapter_breakdown": {
+      "Modern Physics": "66.67%"
+    },
+    "strengths": [],
+    "weaknesses": [],
+    "insights": [
+      "Slow solver",
+      "High negative marking"
+    ]
+  },
+  {
+    "student_id": "STU007",
+    "overall_accuracy": 100.0,
+    "avg_time_per_question": 1.2,
+    "subject_breakdown": {
+      "Math": "100.0%"
+    },
+    "chapter_breakdown": {
+      "Trigonometry": "100.0%"
+    },
+    "strengths": [
+      "Math"
+    ],
+    "weaknesses": [],
+    "insights": []
+  },
+  {
+    "student_id": "STU008",
+    "overall_accuracy": 50.0,
+    "avg_time_per_question": 3.0,
+    "subject_breakdown": {
+      "Chemistry": "50.0%"
+    },
+    "chapter_breakdown": {
+      "Physical": "50.0%"
+    },
+    "strengths": [],
+    "weaknesses": [],
+    "insights": [
+      "High negative marking"
+    ]
+  },
+  {
+    "student_id": "STU009",
+    "overall_accuracy": 55.0,
+    "avg_time_per_question": 2.5,
+    "subject_breakdown": {
+      "Physics": "55.0%"
+    },
+    "chapter_breakdown": {
+      "Mechanics": "55.0%"
+    },
+    "strengths": [],
+    "weaknesses": [],
+    "insights": [
+      "High negative marking"
+    ]
+  },
+  {
+    "student_id": "STU010",
+    "overall_accuracy": 35.0,
+    "avg_time_per_question": 0.4,
+    "subject_breakdown": {
+      "Math": "36.0%"
+    },
+    "chapter_breakdown": {
+      "Calculus": "36.0%"
+    },
+    "strengths": [],
+    "weaknesses": [
+      "Math"
+    ],
+    "insights": [
+      "Weak conceptual foundation",
+      "High negative marking"
+    ]
+  }
+]

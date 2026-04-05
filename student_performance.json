@@ -1,0 +1,77 @@
+[
+  {
+    "student_id": "STU001",
+    "name": "Aryan Sharma",
+    "sessions": [
+      { "session_id": "S01", "marks": "68/100", "time_taken": 45, "accuracy": 0.75, "subject": "Physics", "chapter": "Mechanics", "total_questions": 40, "correct_answers": 30, "incorrect_answers": 10 },
+      { "session_id": "S02", "marks": "+52 -12", "time_taken": 30, "accuracy": 0.65, "subject": "Chemistry", "chapter": "Organic", "total_questions": 20, "correct_answers": 13, "incorrect_answers": 7 }
+    ]
+  },
+  {
+    "student_id": "STU002",
+    "name": "Isha Verma",
+    "sessions": [
+      { "session_id": "S03", "marks": "34/75 (45.3%)", "time_taken": 50, "accuracy": 0.40, "subject": "Physics", "chapter": "Heat", "total_questions": 25, "correct_answers": 10, "incorrect_answers": 15 },
+      { "session_id": "S04", "marks": "80", "time_taken": 40, "accuracy": 0.85, "subject": "Biology", "chapter": "Botany", "total_questions": 50, "correct_answers": 43, "incorrect_answers": 7 }
+    ]
+  },
+  {
+    "student_id": "STU003",
+    "name": "Rohan Gupta",
+    "sessions": [
+      { "session_id": "S05", "marks": "92/100", "time_taken": 120, "accuracy": 0.95, "subject": "Math", "chapter": "Calculus", "total_questions": 30, "correct_answers": 29, "incorrect_answers": 1 },
+      { "session_id": "S06", "marks": "18/25", "time_taken": 15, "accuracy": 0.72, "subject": "Physics", "chapter": "Optics", "total_questions": 25, "correct_answers": 18, "incorrect_answers": 7 }
+    ]
+  },
+  {
+    "student_id": "STU004",
+    "name": "Sanya Malhotra",
+    "sessions": [
+      { "session_id": "S07", "marks": "+15 -4", "time_taken": 60, "accuracy": 0.55, "subject": "Chemistry", "chapter": "Inorganic", "total_questions": 40, "correct_answers": 22, "incorrect_answers": 18 },
+      { "session_id": "S08", "marks": "45/100", "time_taken": 80, "accuracy": 0.45, "subject": "Physics", "chapter": "Mechanics", "total_questions": 50, "correct_answers": 23, "incorrect_answers": 27 }
+    ]
+  },
+  {
+    "student_id": "STU005",
+    "name": "Kabir Singh",
+    "sessions": [
+      { "session_id": "S09", "marks": "75/100", "time_taken": 25, "accuracy": 0.75, "subject": "Biology", "chapter": "Zoology", "total_questions": 40, "correct_answers": 30, "incorrect_answers": 10 },
+      { "session_id": "S10", "marks": "20/100", "time_taken": 10, "accuracy": 0.20, "subject": "Math", "chapter": "Algebra", "total_questions": 50, "correct_answers": 10, "incorrect_answers": 40 }
+    ]
+  },
+  {
+    "student_id": "STU006",
+    "name": "Ananya Pandey",
+    "sessions": [
+      { "session_id": "S11", "marks": "120/180", "time_taken": 150, "accuracy": 0.67, "subject": "Physics", "chapter": "Modern Physics", "total_questions": 45, "correct_answers": 30, "incorrect_answers": 15 }
+    ]
+  },
+  {
+    "student_id": "STU007",
+    "name": "Vikram Rathore",
+    "sessions": [
+      { "session_id": "S12", "marks": "100/100", "time_taken": 30, "accuracy": 1.0, "subject": "Math", "chapter": "Trigonometry", "total_questions": 25, "correct_answers": 25, "incorrect_answers": 0 }
+    ]
+  },
+  {
+    "student_id": "STU008",
+    "name": "Priya Das",
+    "sessions": [
+      { "session_id": "S13", "marks": "+40 -20", "time_taken": 90, "accuracy": 0.50, "subject": "Chemistry", "chapter": "Physical", "total_questions": 30, "correct_answers": 15, "incorrect_answers": 15 }
+    ]
+  },
+  {
+    "student_id": "STU009",
+    "name": "Rahul Bose",
+    "sessions": [
+      { "session_id": "S14", "marks": "55/100", "time_taken": 100, "accuracy": 0.55, "subject": "Physics", "chapter": "Mechanics", "total_questions": 40, "correct_answers": 22, "incorrect_answers": 18 }
+    ]
+  },
+  {
+    "student_id": "STU010",
+    "name": "Meera Joshi",
+    "sessions": [
+      { "session_id": "S15", "marks": "35/100", "time_taken": 20, "accuracy": 0.35, "subject": "Math", "chapter": "Calculus", "total_questions": 50, "correct_answers": 18, "incorrect_answers": 32 }
+    ]
+  }
+]

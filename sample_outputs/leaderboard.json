@@ -1,0 +1,126 @@
+[
+  {
+    "student_id": "STU007",
+    "name": "Vikram Rathore",
+    "score": 68.2,
+    "accuracy": 100.0,
+    "speed": 1.2,
+    "strength": "Math",
+    "weakness": "None",
+    "focus_area": [
+      "Trigonometry"
+    ],
+    "rank": 1
+  },
+  {
+    "student_id": "STU003",
+    "name": "Rohan Gupta",
+    "score": 57.95,
+    "accuracy": 83.5,
+    "speed": 2.45,
+    "strength": "Math",
+    "weakness": "None",
+    "focus_area": [
+      "Calculus",
+      "Optics"
+    ],
+    "rank": 2
+  },
+  {
+    "student_id": "STU001",
+    "name": "Aryan Sharma",
+    "score": 56.0,
+    "accuracy": 70.0,
+    "speed": 1.25,
+    "strength": "None",
+    "weakness": "None",
+    "focus_area": [
+      "Mechanics",
+      "Organic"
+    ],
+    "rank": 3
+  },
+  {
+    "student_id": "STU002",
+    "name": "Isha Verma",
+    "score": 52.45,
+    "accuracy": 62.5,
+    "speed": 1.2,
+    "strength": "Biology",
+    "weakness": "Physics",
+    "focus_area": "Physics",
+    "rank": 4
+  },
+  {
+    "student_id": "STU005",
+    "name": "Kabir Singh",
+    "score": 48.19,
+    "accuracy": 47.5,
+    "speed": 0.39,
+    "strength": "None",
+    "weakness": "Math",
+    "focus_area": "Math",
+    "rank": 5
+  },
+  {
+    "student_id": "STU004",
+    "name": "Sanya Malhotra",
+    "score": 44.76,
+    "accuracy": 50.0,
+    "speed": 1.56,
+    "strength": "None",
+    "weakness": "Physics",
+    "focus_area": "Physics",
+    "rank": 6
+  },
+  {
+    "student_id": "STU006",
+    "name": "Ananya Pandey",
+    "score": 43.18,
+    "accuracy": 67.0,
+    "speed": 3.33,
+    "strength": "None",
+    "weakness": "None",
+    "focus_area": [
+      "Modern Physics"
+    ],
+    "rank": 7
+  },
+  {
+    "student_id": "STU009",
+    "name": "Rahul Bose",
+    "score": 40.5,
+    "accuracy": 55.0,
+    "speed": 2.5,
+    "strength": "None",
+    "weakness": "None",
+    "focus_area": [
+      "Mechanics"
+    ],
+    "rank": 8
+  },
+  {
+    "student_id": "STU010",
+    "name": "Meera Joshi",
+    "score": 38.9,
+    "accuracy": 35.0,
+    "speed": 0.4,
+    "strength": "None",
+    "weakness": "Math",
+    "focus_area": "Math",
+    "rank": 9
+  },
+  {
+    "student_id": "STU008",
+    "name": "Priya Das",
+    "score": 36.0,
+    "accuracy": 50.0,
+    "speed": 3.0,
+    "strength": "None",
+    "weakness": "None",
+    "focus_area": [
+      "Physical"
+    ],
+    "rank": 10
+  }
+]
