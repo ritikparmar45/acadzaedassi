@@ -1,46 +1,67 @@
-# EdTech Recommender System (Dynamic Optimized Study Tasks - DOST)
+# EdTech Recommender System (Backend + React Dashboard)
 
-## Project Overview
-This project is a production-level intelligent recommender system designed for an EdTech platform specializing in JEE/NEET preparation. The system analyzes student performance data across multiple sessions, identifies trends in accuracy and speed, and recommends the "Next Best Study Step" (DOST).
+## 🧠 Project Overview
+This is a production-level intelligent recommender system for an EdTech platform (JEE/NEET prep). It analyzes student performance data and recommends the next best study steps (DOSTs - Dynamic Optimized Study Tasks).
 
-## Approach to Analysis
-The core of the analysis lies in the `AnalyzerService`. We don't just look at the latest score; we perform a deep dive into the following:
-- **Accuracy Trends**: Calculating weighted averages across sessions to see if the student is improving.
-- **Time Efficiency**: Measuring seconds-per-question to identify "Slow Solvers."
-- **Chapter-wise Breakdown**: Identifying specific weak links in the student's foundation.
-- **Behavioral Insights**: Detecting patterns like "High Negative Marking" (guessing behavior) or "Skipping Behavior."
-
-## Recommendation Logic Design
-The recommendation engine (`RecommenderService`) uses a rule-based intelligence layer mapped to the `dost_config.json`.
-1. **Low Accuracy (< 60%)**: Suggests a **Concept Deep Dive** followed by a **Practice Assignment**. This ensures the student doesn't just keep testing their ignorance.
-2. **Slow Solving (> 2 mins/q)**: Triggers a **Speed Race** or **Clicking Power** DOST. These are designed to build mental agility and quick recall.
-3. **High Negative Marking**: Recommends **Picking Power**. This task focuses on question selection strategy—teaching students when to skip tricky questions to protect their score.
-4. **Mastery (> 80% Accuracy)**: Promotes the student to a **Full Practice Test** or increases the difficulty range of the assignments.
-
-## Marks Normalization Strategy
-One of the most challenging parts of this project was handling "messy" data. Our `utils/normalizer.py` handles:
-- **Fractions**: `68/100` or `18/25`.
-- **Absolute Scores**: `+52 -12` (calculating net marks).
-- **Percentages**: `34/75 (45.3%)`.
-- **Raw Numbers**: Direct numeric inputs.
-Everything is converted into a normalized percentage (0–100) to ensure a consistent baseline for the recommendation rules.
-
-## Debugging Process
-The `recommender_buggy.py` file had three critical flaws:
-1. **ID Normalization**: It failed to handle MongoDB-style `$oid` objects, causing filtering to return empty sets.
-2. **Inverted Logic**: It suggested "Speed Race" to students who were already fast, which misses the educational objective of remediation.
-3. **Index Safety**: It lacked checks for empty session history, leading to crashes for new students.
-**Fix**: We implemented a `clean_id` helper, inverted the time-threshold logic, and added robust list-bounds checking.
-
-## Assumptions
-- Time taken in the input JSON is assumed to be in minutes.
-- "High negative marking" is defined as more than 30% of total questions being incorrect.
-- If a student's history is empty, we default to a **Revision** task for context gathering.
-
-## Improvements for Future
-- **Machine Learning**: Moving from rule-based to a collaborative filtering model to suggest DOSTs based on "what helped similar students."
-- **Adaptive Difficulty**: Implementing Item Response Theory (IRT) to calculate "True Difficulty" of questions based on global student success rates.
-- **Real-time Leaderboard**: Using Redis for sub-millisecond leaderboard updates.
+### Key Features:
+- **Modular Backend**: Built with FastAPI, following clean architecture principles.
+- **Data Normalization**: Handles messy performance data (mixed marks formats, HTML tags, duplicate IDs).
+- **Intelligent Engine**: Rule-based recommendation logic based on accuracy, speed, and consistency.
+- **Premium Dashboard**: A modern React.js frontend with glassmorphism UI for visualizing student analytics and study plans.
+- **Live Leaderboard**: Real-time ranking of students based on a weighted performance score.
 
 ---
-*Built with FastAPI, Pandas, and Python 3.10.*
+
+## 🛠️ Technology Stack
+- **Backend**: Python, FastAPI, Uvicorn, Pydantic.
+- **Frontend**: React.js, Vite, Vanilla CSS (Modern Design).
+- **Data**: Pandas / Pure Python for processing.
+
+---
+
+## 🚀 Getting Started
+
+### 1. Prerequisites
+- Python 3.10+
+- Node.js 18+ & npm
+
+### 2. Backend Setup
+```powershell
+# Navigate to root
+pip install -r requirements.txt
+python main.py
+```
+Server runs at: `http://localhost:8000`
+
+### 3. Frontend Setup
+```powershell
+# In a new terminal
+cd frontend
+npm install
+npm run dev
+```
+Dashboard runs at: `http://localhost:5173`
+
+---
+
+## 📊 API Endpoints
+- `POST /analyze/{student_id}`: Returns deep performance metrics and behavioral insights.
+- `POST /recommend/{student_id}`: Returns a multi-step personalized Study Path (DOST).
+- `GET /leaderboard`: Returns the global ranking of all students.
+- `GET /question/{question_id}`: Fetches normalized question data.
+
+---
+
+## 📈 Recommendation Logic (DOST)
+The system analyzes three main vectors:
+1. **Accuracy**: If < 60%, remediation tasks (Concept/Practice) are prioritized.
+2. **Speed**: If > 2.0 mins/question, "Speed Race" tasks are assigned.
+3. **Behavior**: Detects "High Negative Marking" to trigger "Picking Power" training.
+
+---
+
+## 🛠️ Internal Debugging
+The project includes a `recommender_fixed.py` which demonstrates the fixes for:
+- Incorrect logic for speed-based recommendations.
+- Failure to handle mixed ID formats (`$oid`).
+- Missing list-bounds checking for new students.
